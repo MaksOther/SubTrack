@@ -1,0 +1,8 @@
+bin/
+.env
+.git
+.gitignore
+.DS_Store
+*.test
+coverage.out
+README.md

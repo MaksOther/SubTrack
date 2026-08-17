@@ -1,0 +1,5 @@
+DROP TABLE IF EXISTS payments;
+DROP TABLE IF EXISTS coupons;
+DROP TABLE IF EXISTS subscriptions;
+DROP TABLE IF EXISTS subscribers;
+DROP TABLE IF EXISTS plans;
